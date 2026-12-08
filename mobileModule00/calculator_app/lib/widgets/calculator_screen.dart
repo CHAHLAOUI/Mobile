@@ -20,6 +20,7 @@ class CalculatorScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    
     return Scaffold(
       appBar: AppBar(title: const Text('Calculator'), centerTitle: true),
       body: SafeArea(
